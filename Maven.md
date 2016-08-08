@@ -18,8 +18,10 @@ That’s all, just folders and files, installation is NOT required.
 Add both M2_HOME and MAVEN_HOME variables in the Windows environment, and point it to your Maven folder.
 **M2_HOME** or **MAVEN_HOME**
 Maven document said add M2_HOME only, but some programs still reference Maven folder with MAVEN_HOME, so, it’s safer to add both.
+
 **4. Add To PATH**
 Update PATH variable, append Maven bin folder – %M2_HOME%\bin, so that you can run the Maven’s command everywhere.
+
 5. Verification
 Done, to verify it, run mvn –version in the command prompt.
 
