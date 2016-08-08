@@ -22,7 +22,7 @@ Maven document said add M2_HOME only, but some programs still reference Maven fo
 **4. Add To PATH**
 Update PATH variable, append Maven bin folder – %M2_HOME%\bin, so that you can run the Maven’s command everywhere.
 
-5. Verification
+**5. Verification**
 Done, to verify it, run mvn –version in the command prompt.
 
 
