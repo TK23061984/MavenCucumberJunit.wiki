@@ -7,11 +7,13 @@ To install Apache Maven on Windows, you just need to download the Maven’s zip 
 
 **1. JDK and JAVA_HOME**
 Make sure JDK is installed, and “JAVA_HOME” variable is added as Windows environment variable.
+
 **2. Download Apache Maven**
 Visit Maven official website, download the Maven zip file, for example : apache-maven-3.2.2-bin.zip. Unzip it to the folder you want to install Maven.
 Assume you unzip to this folder – C:\Program Files\Apache\maven
 _**Note**_
 That’s all, just folders and files, installation is NOT required.
+
 **3. Add M2_HOME and MAVEN_HOME**
 Add both M2_HOME and MAVEN_HOME variables in the Windows environment, and point it to your Maven folder.
 **M2_HOME** or **MAVEN_HOME**
